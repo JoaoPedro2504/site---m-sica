@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+/* VARIÁVEIS NO CSS */
+:root {
+    --cor-de-fundo: #09090B;
+    --cor-principal: #F7B733;
+    --cor-secundaria: #fc4b1a;
+    --texto-principal: #fff;
+    --texto-de-fundo-secundaria: #A1A1AA;
+    --cor-section: #3d3d3f;
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+    font-family: "Inter", sans-serif;
+}
+
+header {
+    height: 80px;
+    background-color: var(--cor-section);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+header h3 {
+    color: var(--cor-principal);
+    font-size: 2em;
+}
+
+nav a {
+    color: var(--texto-de-fundo-secundaria);
+    font-weight: 500;
+}
+
+.btn {
+    background-color: var(--texto-principal);
+    border-radius: 10px;
+    padding: 10px 20px 10px 20px;
+    border: 2px solid var(--texto-principal);
+    transition: all 0.6s;
+    color: var(--cor-de-fundo);
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: var(--texto-principal);
+    border: 2px solid var(--texto-principal);
+}
+
+.btn-outline {
+    background-color: --;
+    color: var(--texto-principal);
+    border-radius: 10px;
+    padding: 15px 20px;
+    border: 2px var(--texto-principal);
+    transition: all 0.6s;
+}
+
+.btn-outline:hover {
+    background-color: var(--texto-principal);
+    color: var(--cor-de-fundo);
+}
+nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.banner {
+    min-height: 80vh;
+    background-image: url(../img/sol.png);
+    background-position: bottom center;
+    background-size: cover;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    align-content: center;
+    gap: 10px; 
+} 
+
+.banner h2 {
+    color: var(--texto-principal);
+    font-size: 3em;
+    font-weight: 900;
+}
+
+.banner h3 {
+    color: var(--texto-principal);
+    font-size: 1.5em;
+    font-weight: 500;
+}
+
+.banner div {
+    margin-top: 30px;
+}
+
+.conheca-app {
+    display: flex;
+    background-color: var(--cor-de-fundo);
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.conheca-app h3 {
+    color: var(--cor-principal);
+    font-weight: 500;
+    font-size: 0.8em;
+    text-transform: uppercase;
+}
+
+.conheca-app h1 {
+    color:var(--texto-principal);
+    font-weight: 900;
+    font-size: 2em;
+}
+
+.conheca-app p {
+    color:var(--texto-de-fundo-secundaria);
+    font-size: 0.8em;
+    font-weight: 200;
+}
+
+.conheca-app div {
+    max-width: 500px;
+}
+
+.conheca-app img {
+    max-width: 400px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 15px;
+}
+
+footer h3 {
+    color: var(--texto-principal);
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.icones {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.icones p {
+    color: var(--texto-de-fundo-secundaria);
+
+}
+
+
+@media (max-width: 768px) {
+
+    .banner h2{
+        font-size: 2em;
+    }
+
+    .conheca-app {
+        padding: 0px 25px;
+    }
+}
+
+@media (max-width: 426px) {
+    header {
+        flex-direction: column;
+        padding-top: 20px;
+        height: auto;
+    }
+
+    nav {
+        flex-direction: column;
+        padding-top: 30px;
+    }
+
+    .banner {
+        text-align: center;
+    }
+
+    .banner img {
+        width: 80%;
+    }
+
+    .banner h2 {
+        font-size: 1.7em;
+    }
+
+    .banner h3 {
+        font-size: 1em;
+    }
+
+    .conheca-app {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 376px) {
+
+    .icones {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 321px) {
+
+    .conheca-app img {
+        max-width: 80%;
+    }
+
+    .conheca-app h1 {
+        font-size: 1.7em;
+    }
+
+    .bannner {
+        min-height: 105vh;
+    }
+}
